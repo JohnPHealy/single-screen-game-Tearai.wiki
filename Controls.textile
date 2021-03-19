@@ -1,3 +1,6 @@
+
 A = move left
+
 D = move right
+
 Spacebar = jump (jump force varies by how long you hold the Spacebar)
