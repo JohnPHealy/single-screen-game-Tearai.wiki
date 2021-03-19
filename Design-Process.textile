@@ -5,3 +5,9 @@ Whiteboxing:
 The first thing I did when I started to create the level was whiteboxing based on the sketches I did for the concept level design.
 !https://cdn.discordapp.com/attachments/709706414423146616/822491749561139220/unknown.png!
 This was to help me to visualize what my level will look like so I can either add more or decrease more to make the level better. 
+
+Playtesting: 
+
+During the Playtesting I have noticed some issue such as there is not enough platforms for the player to choose from and they had no idea where to go from the start.
+!https://cdn.discordapp.com/attachments/709706414423146616/822492791291510784/unknown.png!
+After getting these precious feedback I knew that there are so many areas that I can improve my game on
