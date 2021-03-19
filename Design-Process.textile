@@ -20,3 +20,6 @@ There are now more platforms and more enemies which makes the game more exciting
 Final Evaluation:
 
 With the whiteboxing done, it was time to add sprites and tilemaps into the level to make it more aesthetically pleasing. Also I made the map bigger because after few more playtesting after Iteration the game was still lacking.!https://cdn.discordapp.com/attachments/709706414423146616/822494888746549298/unknown.png!
+As seen with the image above the map is now bigger and at the beginning there is a camera that shows the whole map so the player can decide how they wanted to completed it as it was an issue I discovered in playtesting.
+!https://cdn.discordapp.com/attachments/709706414423146616/822495318440411186/unknown.png!
+Tilemaps and lighting are added to the whiteboxing to make the game look more atmospheric. 
