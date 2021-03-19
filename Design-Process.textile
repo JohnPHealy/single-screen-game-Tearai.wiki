@@ -16,3 +16,7 @@ Iteration:
 
 After the playtesting it was very clear to me that my game is lacking a lot currently, so following their feedback I added a lot of the changes.!https://cdn.discordapp.com/attachments/709706414423146616/822493699681288273/unknown.png!
 There are now more platforms and more enemies which makes the game more exciting to play comparing to the older versions where you can go one path and there was no challenge at all.
+
+Final Evaluation:
+
+With the whiteboxing done, it was time to add sprites and tilemaps into the level to make it more aesthetically pleasing. Also I made the map bigger because after few more playtesting after Iteration the game was still lacking.!https://cdn.discordapp.com/attachments/709706414423146616/822494888746549298/unknown.png!
