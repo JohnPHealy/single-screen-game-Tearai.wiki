@@ -1,0 +1,6 @@
+In this assignment I had an idea which was to make a platformer. The idea itself was inspired by the popular game Jump King.
+
+Whiteboxing:
+
+The first thing I did when I started to create the level was whiteboxing based on the sketches I did for the concept level design.
+!https://cdn.discordapp.com/attachments/709706414423146616/822491749561139220/unknown.png!
