@@ -4,3 +4,4 @@ Whiteboxing:
 
 The first thing I did when I started to create the level was whiteboxing based on the sketches I did for the concept level design.
 !https://cdn.discordapp.com/attachments/709706414423146616/822491749561139220/unknown.png!
+This was to help me to visualize what my level will look like so I can either add more or decrease more to make the level better. 
